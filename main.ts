@@ -9,3 +9,4 @@ const excuse =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", excuse + "\n", { encoding: "utf8", mode: 0o644 });
+// A plain admission often travels further than a grand explanation.
